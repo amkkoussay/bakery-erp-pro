@@ -558,9 +558,6 @@ CREATE INDEX idx_log_created ON activity_log(created_at);
 -- INSERT DEFAULT DATA
 -- ============================================
 
--- Default admin user (password: admin123)
-INSERT INTO users (username, password_hash, full_name, role) 
-VALUES ('admin', 'scrypt:32768:8:1$Z0W7PNUrzUSfjist$05a4605220a1c1ad94f352ea06a73e9e46fec86ab552c2aa37e1811509729f1e49716edf469c50970dab6e04c31ae06aceb7beaf1e1928bd366ee6bbf11fab3b', 'System Administrator', 'admin');
 
 -- Default warehouse
 INSERT INTO warehouses (name, location) VALUES ('Main Bakery', 'Main Location');
